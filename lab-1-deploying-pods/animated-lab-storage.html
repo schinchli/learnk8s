@@ -1,4 +1,15 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Storage in EKS — Animated Lab</title></head><body>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Storage in EKS — Animated Lab</title><!-- seo:start -->
+<link rel="canonical" href="https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-storage.html">
+<meta name="author" content="Shashank Chinchli">
+<meta name="description" content="Managing Storage in EKS: 20-step walkthrough · StatefulSets · PV/PVC/StorageClass · EBS · EFS · CSI · Secrets Manager.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Storage in EKS — Animated Lab">
+<meta property="og:description" content="Managing Storage in EKS: 20-step walkthrough · StatefulSets · PV/PVC/StorageClass · EBS · EFS · CSI · Secrets Manager.">
+<meta property="og:url" content="https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-storage.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Storage in EKS — Animated Lab", "description": "Managing Storage in EKS: 20-step walkthrough · StatefulSets · PV/PVC/StorageClass · EBS · EFS · CSI · Secrets Manager.", "url": "https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-storage.html", "inLanguage": "en", "learningResourceType": "Animated lab", "author": {"@type": "Person", "@id": "https://schinchli.github.io/#person", "name": "Shashank Chinchli", "url": "https://schinchli.github.io/"}}</script>
+<!-- seo:end -->
+</head><body>
+<!-- seo:start --><noscript><h1>Managing Storage in EKS</h1><p>20-step walkthrough · StatefulSets · PV/PVC/StorageClass · EBS · EFS · CSI · Secrets Manager</p><ol><li>Stateless vs stateful apps</li><li>StatefulSets — ordered pods with stable identity</li><li>Ephemeral volume (emptyDir)</li><li>PV → PVC → Pod: the binding lifecycle</li><li>StorageClass — dynamic provisioning</li><li>EBS vs EFS — when to use each</li><li>CSI drivers — the bridge to AWS storage</li><li>Kubernetes Secrets — base64 is NOT encryption</li><li>ASCP — AWS Secrets Manager for EKS pods</li><li>Module 08 — key takeaways</li></ol><p>By <a href="https://schinchli.github.io/">Shashank Chinchli</a>.</p></noscript><!-- seo:end -->
 <script>
 window.LAB_CONFIG={badge:'MODULE 08',icon:'💾',title:'Managing Storage in EKS',subtitle:'20-step walkthrough · StatefulSets · PV/PVC/StorageClass · EBS · EFS · CSI · Secrets Manager',color1:'rgba(243,156,18,.85)',color2:'rgba(39,174,96,.85)',railLinks:[{href:'index.html',icon:'🏠',title:'Dashboard'},{href:'animated-lab-eks-fundamentals.html',icon:'🔶',title:'EKS Fundamentals'},{href:'animated-lab-observability.html',icon:'🔭',title:'Observability'},{href:'../course-flashcards/module-08/index.html',icon:'🃏',title:'Flashcards',active:true}],bottomLinks:[{href:'../course-flashcards/module-08/index.html',label:'🃏 Module 08 Flashcards'},{href:'animated-lab-observability.html',label:'🔭 Observability'},{href:'../course-flashcards/index.html',label:'📖 All Modules'}]};
 window.LAB_STEPS=[

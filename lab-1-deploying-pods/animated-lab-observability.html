@@ -1,4 +1,15 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Observability — Animated Lab</title></head><body>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Observability — Animated Lab</title><!-- seo:start -->
+<link rel="canonical" href="https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-observability.html">
+<meta name="author" content="Shashank Chinchli">
+<meta name="description" content="Configuring Observability in EKS: 18-step walkthrough · 3 pillars · Prometheus · Grafana · CloudWatch Container Insights · Fluent Bit · X-Ray.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Observability — Animated Lab">
+<meta property="og:description" content="Configuring Observability in EKS: 18-step walkthrough · 3 pillars · Prometheus · Grafana · CloudWatch Container Insights · Fluent Bit · X-Ray.">
+<meta property="og:url" content="https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-observability.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Observability — Animated Lab", "description": "Configuring Observability in EKS: 18-step walkthrough · 3 pillars · Prometheus · Grafana · CloudWatch Container Insights · Fluent Bit · X-Ray.", "url": "https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-observability.html", "inLanguage": "en", "learningResourceType": "Animated lab", "author": {"@type": "Person", "@id": "https://schinchli.github.io/#person", "name": "Shashank Chinchli", "url": "https://schinchli.github.io/"}}</script>
+<!-- seo:end -->
+</head><body>
+<!-- seo:start --><noscript><h1>Configuring Observability in EKS</h1><p>18-step walkthrough · 3 pillars · Prometheus · Grafana · CloudWatch Container Insights · Fluent Bit · X-Ray</p><ol><li>Observability vs monitoring</li><li>The three pillars</li><li>Prometheus — scrape, store, query</li><li>CloudWatch Container Insights</li><li>Control plane log types</li><li>Container log routing — Fluent Bit</li><li>Fargate log routing — special setup</li><li>Distributed tracing — why logs alone fail</li><li>ADOT + AWS X-Ray architecture</li><li>Module 07 — key takeaways</li></ol><p>By <a href="https://schinchli.github.io/">Shashank Chinchli</a>.</p></noscript><!-- seo:end -->
 <script>
 window.LAB_CONFIG={badge:'MODULE 07',icon:'🔭',title:'Configuring Observability in EKS',subtitle:'18-step walkthrough · 3 pillars · Prometheus · Grafana · CloudWatch Container Insights · Fluent Bit · X-Ray',color1:'rgba(56,189,248,.85)',color2:'rgba(243,156,18,.85)',railLinks:[{href:'index.html',icon:'🏠',title:'Dashboard'},{href:'animated-lab-eks-fundamentals.html',icon:'🔶',title:'EKS Fundamentals'},{href:'animated-lab-networking.html',icon:'🌐',title:'Networking'},{href:'../course-flashcards/module-07/index.html',icon:'🃏',title:'Flashcards',active:true}],bottomLinks:[{href:'../course-flashcards/module-07/index.html',label:'🃏 Module 07 Flashcards'},{href:'animated-lab-networking.html',label:'🌐 Networking'},{href:'../course-flashcards/index.html',label:'📖 All Modules'}]};
 window.LAB_STEPS=[

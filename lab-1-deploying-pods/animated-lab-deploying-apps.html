@@ -1,4 +1,15 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Deploying Apps to EKS — Animated Lab</title></head><body>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Deploying Apps to EKS — Animated Lab</title><!-- seo:start -->
+<link rel="canonical" href="https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-deploying-apps.html">
+<meta name="author" content="Shashank Chinchli">
+<meta name="description" content="Deploying Applications to EKS: 18-step walkthrough · ECR · image scanning · Helm · chart anatomy · templating.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Deploying Apps to EKS — Animated Lab">
+<meta property="og:description" content="Deploying Applications to EKS: 18-step walkthrough · ECR · image scanning · Helm · chart anatomy · templating.">
+<meta property="og:url" content="https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-deploying-apps.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Deploying Apps to EKS — Animated Lab", "description": "Deploying Applications to EKS: 18-step walkthrough · ECR · image scanning · Helm · chart anatomy · templating.", "url": "https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-deploying-apps.html", "inLanguage": "en", "learningResourceType": "Animated lab", "author": {"@type": "Person", "@id": "https://schinchli.github.io/#person", "name": "Shashank Chinchli", "url": "https://schinchli.github.io/"}}</script>
+<!-- seo:end -->
+</head><body>
+<!-- seo:start --><noscript><h1>Deploying Applications to EKS</h1><p>18-step walkthrough · ECR · image scanning · Helm · chart anatomy · templating</p><ol><li>From kubectl to automated deployment</li><li>ECR — the container image registry</li><li>ECR workflow — 5 steps</li><li>Image scanning — Basic vs Enhanced</li><li>What is Helm?</li><li>Helm chart anatomy</li><li>Helm templating — values.yaml feeds templates</li><li>Helm chart repositories</li><li>Knowledge checks — official answers</li><li>Module 04 — key takeaways</li></ol><p>By <a href="https://schinchli.github.io/">Shashank Chinchli</a>.</p></noscript><!-- seo:end -->
 <script>
 window.LAB_CONFIG={badge:'MODULE 04',icon:'🚀',title:'Deploying Applications to EKS',subtitle:'18-step walkthrough · ECR · image scanning · Helm · chart anatomy · templating',color1:'rgba(243,156,18,.85)',color2:'rgba(129,140,248,.85)',railLinks:[{href:'index.html',icon:'🏠',title:'Dashboard'},{href:'animated-lab-eks-fundamentals.html',icon:'🔶',title:'EKS Fundamentals'},{href:'animated-lab-building-eks-cluster.html',icon:'🔧',title:'Building Clusters'},{href:'../course-flashcards/module-04/index.html',icon:'🃏',title:'Flashcards',active:true}],bottomLinks:[{href:'../course-flashcards/module-04/index.html',label:'🃏 Module 04 Flashcards'},{href:'animated-lab-building-eks-cluster.html',label:'🔧 Building Clusters'},{href:'../course-flashcards/index.html',label:'📖 All Modules'}]};
 window.LAB_STEPS=[

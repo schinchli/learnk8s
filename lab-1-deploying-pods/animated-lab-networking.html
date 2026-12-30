@@ -1,4 +1,15 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>EKS Networking — Animated Lab</title></head><body>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>EKS Networking — Animated Lab</title><!-- seo:start -->
+<link rel="canonical" href="https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-networking.html">
+<meta name="author" content="Shashank Chinchli">
+<meta name="description" content="Managing Networking in EKS: 20-step walkthrough · VPC CNI · pod networking · Services · Ingress · Network Policies · DNS.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EKS Networking — Animated Lab">
+<meta property="og:description" content="Managing Networking in EKS: 20-step walkthrough · VPC CNI · pod networking · Services · Ingress · Network Policies · DNS.">
+<meta property="og:url" content="https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-networking.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "EKS Networking — Animated Lab", "description": "Managing Networking in EKS: 20-step walkthrough · VPC CNI · pod networking · Services · Ingress · Network Policies · DNS.", "url": "https://schinchli.github.io/learnk8s/lab-1-deploying-pods/animated-lab-networking.html", "inLanguage": "en", "learningResourceType": "Animated lab", "author": {"@type": "Person", "@id": "https://schinchli.github.io/#person", "name": "Shashank Chinchli", "url": "https://schinchli.github.io/"}}</script>
+<!-- seo:end -->
+</head><body>
+<!-- seo:start --><noscript><h1>Managing Networking in EKS</h1><p>20-step walkthrough · VPC CNI · pod networking · Services · Ingress · Network Policies · DNS</p><ol><li>VPC for EKS — public and private subnets</li><li>Three communication patterns in EKS</li><li>VPC CNI — pods get real VPC IPs</li><li>Default-deny then selective allow</li><li>Four Service types — overview</li><li>ClusterIP — internal service routing</li><li>LoadBalancer — instance mode vs IP mode</li><li>Ingress — HTTP path-based routing</li><li>Three-layer DNS in EKS</li><li>Knowledge checks + traffic routing summary</li><li>Module 06 — key takeaways</li></ol><p>By <a href="https://schinchli.github.io/">Shashank Chinchli</a>.</p></noscript><!-- seo:end -->
 <script>
 window.LAB_CONFIG={badge:'MODULE 06',icon:'🌐',title:'Managing Networking in EKS',subtitle:'20-step walkthrough · VPC CNI · pod networking · Services · Ingress · Network Policies · DNS',color1:'rgba(129,140,248,.85)',color2:'rgba(56,189,248,.85)',railLinks:[{href:'index.html',icon:'🏠',title:'Dashboard'},{href:'animated-lab-eks-fundamentals.html',icon:'🔶',title:'EKS Fundamentals'},{href:'animated-lab-scale-gitops.html',icon:'📈',title:'Scale & GitOps'},{href:'../course-flashcards/module-06/index.html',icon:'🃏',title:'Flashcards',active:true}],bottomLinks:[{href:'../course-flashcards/module-06/index.html',label:'🃏 Module 06 Flashcards'},{href:'animated-lab-scale-gitops.html',label:'📈 Scale & GitOps'},{href:'../course-flashcards/index.html',label:'📖 All Modules'}]};
 window.LAB_STEPS=[
